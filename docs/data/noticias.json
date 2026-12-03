@@ -1,5 +1,41 @@
 [
  {
+  "id": "e0b5a1f47052893b",
+  "titulo": "Refinaria de Paulínia atinge capacidade máxima e prepara expansão de processamento",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1BES0FGM043YVR3cUh5Y2Zjd2dpU0RIZF9yeXN4cEN4c2pFZk1PblptVmVBTUJ0SjV0YS1EVlJFWU1kV0FWLXlNRkJMd2pTNzdtWkdxRkhSYjBGeHVmT0V2OURiaE53ZlFSV2dxa3FFaXotbEhuSHhDdVBTX0xsLS1LZEMxeHduZ3pjbENKR2QxTmxpejN2Sk9jaUYxVWk3NzBmOHVDSWRldzZZdFEzN0VNQjNiNWFGUlo4bUhtSHZIb1E?oc=5",
+  "fonte": "Portal VV8",
+  "publicado": "2026-12-03T09:03:00+00:00",
+  "coletado": "2026-12-03T12:30:39.992288+00:00",
+  "resumo": "Refinaria de Paulínia atinge capacidade máxima e prepara expansão de processamento",
+  "empresa": "",
+  "tipo": "Expansão",
+  "setor": "Energia e Petróleo",
+  "valores": [],
+  "valor_reais": 0.0,
+  "empregos": 0,
+  "pontuacao": 9,
+  "relevancia": "media"
+ },
+ {
+  "id": "7b9992d32ca84bc9",
+  "titulo": "Guerra no Oriente Médio impulsiona produção da maior refinaria do Brasil, que agora prepara ampliação",
+  "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/03/guerra-no-oriente-medio-impulsiona-producao-da-maior-refinaria-do-brasil-que-agora-prepara-ampliacao.ghtml",
+  "fonte": "g1.globo.com",
+  "publicado": "2026-12-03T00:00:00+00:00",
+  "coletado": "2026-12-03T12:30:42.790248+00:00",
+  "resumo": "O investimento faz parte de um projeto previsto nos planos estratégicos da Petrobras e cujo aporte chega a R$ 350 milhões. Aos 58 anos, Rogério Torres Moreira assume o comando da Replan após construir uma carreira de 39 anos dentro da Petrobras — Foto: Fernando Evans O novo gerente geral também terá de conduzir investimentos que ampliarão a capacidade de processamento da refinaria de Paulínia e preparar uma parada programada de manutenção que deve mobilizar até 5 mil trabalhadores extras em 2027.",
+  "empresa": "",
+  "tipo": "Expansão",
+  "setor": "Energia e Petróleo",
+  "valores": [
+   "R$ 350 milhões"
+  ],
+  "valor_reais": 350000000.0,
+  "empregos": 0,
+  "pontuacao": 32,
+  "relevancia": "alta"
+ },
+ {
   "id": "1d87ae1401c289bb",
   "titulo": "Orizon ganha aval da ANP para certificado verde de biometano do Grande Recife",
   "link": "https://movimentoeconomico.com.br/geral/redacao/2026/11/27/orizon-ganha-aval-da-anp-para-certificado-verde-de-biometano-do-grande-recife/",
