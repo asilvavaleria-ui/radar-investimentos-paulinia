@@ -33,7 +33,10 @@
   "valor_reais": 350000000.0,
   "empregos": 0,
   "pontuacao": 32,
-  "relevancia": "alta"
+  "relevancia": "alta",
+  "outras_fontes": [
+   "TV Jaguari"
+  ]
  },
  {
   "id": "1d87ae1401c289bb",
