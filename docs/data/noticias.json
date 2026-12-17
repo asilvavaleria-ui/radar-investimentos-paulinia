@@ -1,5 +1,22 @@
 [
  {
+  "id": "50e11e9060d74383",
+  "titulo": "Danilo Barros inaugura residências inclusivas a pessoas com deficiência",
+  "link": "https://www.tribunaliberal.com.br/politica/Danilo-Barros-inaugura-residencias-inclusivas-a-pessoas-com-deficiencia",
+  "fonte": "Tribuna Liberal",
+  "publicado": "2026-12-16T13:11:00+00:00",
+  "coletado": "2026-12-17T16:28:54.343155+00:00",
+  "resumo": "O novo serviço foi implantado por meio da Secretaria\r\nMunicipal de Assistência Social e integra a Proteção Social Especial de Alta\r\nComplexidade do Sistema Único de Assistência Social (SUAS). O prefeito Danilo Barros (PL) destacou que a implantação das\r\nresidências representa a ampliação das políticas públicas destinadas à\r\npopulação em situação de vulnerabilidade social.",
+  "empresa": "Danilo Barros",
+  "tipo": "Início de operação",
+  "setor": "Indústria",
+  "valores": [],
+  "valor_reais": 0.0,
+  "empregos": 0,
+  "pontuacao": 12,
+  "relevancia": "media"
+ },
+ {
   "id": "4c0621a812aa6ae4",
   "titulo": "Parceria entre Edge e Orizon, OneBio emite primeiros certificados de biometano da planta de Paulínia",
   "link": "https://valor.globo.com/empresas/noticia/2026/12/15/parceria-entre-edge-e-orizon-onebio-emite-primeiros-certificados-de-biometano-da-planta-de-paulinia.ghtml",
@@ -16,7 +33,8 @@
   "pontuacao": 9,
   "relevancia": "media",
   "outras_fontes": [
-   "XP Investimentos"
+   "XP Investimentos",
+   "JornalCana"
   ]
  },
  {
