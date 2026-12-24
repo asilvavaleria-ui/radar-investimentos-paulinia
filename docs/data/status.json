@@ -1,8 +1,8 @@
 {
- "ultima_execucao": "2026-12-23T23:45:05.633301+00:00",
+ "ultima_execucao": "2026-12-24T17:12:43.311275+00:00",
  "novas_na_ultima_execucao": 0,
  "total_noticias": 64,
- "fontes_consultadas": 227,
- "fontes_com_falha": 0,
- "links_google_nao_decodificados": 3
+ "fontes_consultadas": 226,
+ "fontes_com_falha": 1,
+ "links_google_nao_decodificados": 0
 }
